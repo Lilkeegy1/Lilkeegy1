@@ -19,4 +19,16 @@ Hi! I'm Jaden, a middle schooler in the SF Bay Area.
 
 My coding timeline:
 - 2021: Started Scratch ([My first Scratch project!](https://scratch.mit.edu/projects/566648248/))
-- [WIP]
+- February 2026 - Started beginner Python
+- June 2026 - Joined a Python/Machine Learning course
+
+Right now, I know:
+- Basic Python (variables, types, loops, ranges, functions, etc.)
+- Markdown
+
+Over the next year or two, I want to learn:
+- SQL
+- HTML/CSS
+- Mojo
+- JavaScript
+- TypeScript
